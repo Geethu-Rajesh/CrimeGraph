@@ -1,0 +1,303 @@
+
+/* =========================================
+   CRIMINAL INTERACTION ANALYSIS DASHBOARD
+   CORPORATE + FUTURISTIC THEME
+   ========================================= */
+
+/* GLOBAL APP */
+.stApp {
+    background: #0B1220 !important;
+    color: #E5EAF3 !important;
+    font-family: 'Inter', sans-serif;
+}
+
+.stAppViewContainer {
+    background: #0B1220 !important;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+    max-width: 1500px;
+}
+
+/* GLOBAL TEXT */
+p, li {
+    color: #CBD5E1;
+}
+
+small {
+    color: #94A3B8 !important;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+    color: #F1F5F9 !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    letter-spacing: -0.5px;
+}
+
+h2, h3 {
+    letter-spacing: -0.3px;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background: #111C2E !important;
+    border-right: 1px solid #263A55;
+}
+
+section[data-testid="stSidebar"] > div {
+    background: #111C2E !important;
+}
+
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label {
+    color: #CBD5E1 !important;
+}
+
+/* SIDEBAR NAVIGATION */
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    border-radius: 8px;
+    padding: 7px 10px;
+    transition: background 0.2s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: #1A3048;
+}
+
+/* =========================================
+   METRIC CARDS - FIXED VISIBILITY
+   ========================================= */
+
+div[data-testid="stMetric"] {
+    background: #111C2E !important;
+    border: 1px solid #263A55 !important;
+    padding: 20px !important;
+    border-radius: 12px !important;
+    transition: border-color 0.2s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    border-color: #36D6C5 !important;
+}
+
+/* Metric labels */
+div[data-testid="stMetricLabel"],
+div[data-testid="stMetricLabel"] p,
+div[data-testid="stMetricLabel"] label {
+    color: #CBD5E1 !important;
+    -webkit-text-fill-color: #CBD5E1 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+/* Metric values - target all nested elements */
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] *,
+div[data-testid="stMetricValue"] div,
+div[data-testid="stMetricValue"] span {
+    color: #36D6C5 !important;
+    -webkit-text-fill-color: #36D6C5 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+}
+
+/* Metric delta */
+div[data-testid="stMetricDelta"],
+div[data-testid="stMetricDelta"] * {
+    color: #2DD4BF !important;
+    -webkit-text-fill-color: #2DD4BF !important;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background: #123247 !important;
+    color: #36D6C5 !important;
+    border: 1px solid #246078 !important;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: #17445A !important;
+    border-color: #36D6C5 !important;
+    color: #FFFFFF !important;
+}
+
+/* SELECT BOX */
+div[data-baseweb="select"] > div {
+    background: #16243A !important;
+    border-color: #354B66 !important;
+    border-radius: 8px;
+}
+
+div[data-baseweb="select"] span {
+    color: #E5EAF3 !important;
+}
+
+/* DROPDOWN */
+div[data-baseweb="popover"] {
+    background: #16243A !important;
+}
+
+div[role="option"] {
+    background: #16243A !important;
+    color: #E5EAF3 !important;
+}
+
+div[role="option"]:hover {
+    background: #1E3A52 !important;
+}
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: #16243A !important;
+    color: #F1F5F9 !important;
+    border: 1px solid #354B66 !important;
+    border-radius: 8px;
+}
+
+/* SLIDERS */
+div[data-testid="stSlider"] {
+    color: #36D6C5;
+}
+
+/* TABLES */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #263A55;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* TABS */
+.stTabs [data-baseweb="tab"] {
+    color: #A8B8CC !important;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #36D6C5 !important;
+    border-bottom-color: #36D6C5 !important;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #263A55 !important;
+}
+
+/* DASHBOARD HEADER */
+.dashboard-header {
+    background: linear-gradient(120deg, #111C2E, #142A40);
+    border: 1px solid #263A55;
+    border-left: 3px solid #36D6C5;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-eyebrow {
+    color: #36D6C5 !important;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.dashboard-title {
+    color: #F1F5F9 !important;
+    font-size: 30px;
+    font-weight: 800;
+    margin-top: 7px;
+}
+
+.dashboard-subtitle {
+    color: #A8B8CC !important;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* STREAMLIT TOP HEADER */
+header[data-testid="stHeader"] {
+    background: #0B1220 !important;
+}
+
+/* TOP TOOLBAR */
+div[data-testid="stToolbar"] {
+    background: transparent !important;
+}
+
+/* DEPLOY MENU */
+header[data-testid="stHeader"] button {
+    color: #E5EAF3 !important;
+}
+
+/* EXPANDERS */
+div[data-testid="stExpander"] {
+    background: #111C2E;
+    border: 1px solid #263A55;
+    border-radius: 10px;
+}
+
+div[data-testid="stExpander"] summary {
+    color: #E5EAF3 !important;
+}
+
+/* ALERTS */
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* CAPTIONS */
+.stCaption {
+    color: #94A3B8 !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B1220;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #354B66;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #36D6C5;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .block-container {
+        padding-top: 1rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .dashboard-title {
+        font-size: 23px;
+    }
+
+    div[data-testid="stMetric"] {
+        padding: 14px !important;
+    }
+
+    div[data-testid="stMetricValue"] * {
+        font-size: 23px !important;
+    }
+}

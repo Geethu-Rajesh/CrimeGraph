@@ -1,0 +1,14 @@
+Comparison,Common_Nodes,ARI,Dataset,Test
+Meetings: Resolution 0.8 vs 1.0,95,0.843,Meetings,Resolution Stability
+Meetings: Resolution 1.0 vs 1.2,95,0.7736,Meetings,Resolution Stability
+Meetings: Resolution 0.8 vs 1.2,95,0.6321,Meetings,Resolution Stability
+Phone Calls: Resolution 0.8 vs 1.0,94,0.8887,Phone Calls,Resolution Stability
+Phone Calls: Resolution 1.0 vs 1.2,94,0.9595,Phone Calls,Resolution Stability
+Phone Calls: Resolution 0.8 vs 1.2,94,0.8483,Phone Calls,Resolution Stability
+Sicilian Mafia: Resolution 0.8 vs 1.0,143,0.791,Sicilian Mafia,Resolution Stability
+Sicilian Mafia: Resolution 1.0 vs 1.2,143,0.7859,Sicilian Mafia,Resolution Stability
+Sicilian Mafia: Resolution 0.8 vs 1.2,143,0.599,Sicilian Mafia,Resolution Stability
+Meetings: Weighted vs Unweighted,95,0.6517,Meetings,Weighted vs Unweighted
+Phone Calls: Weighted vs Unweighted,94,0.537,Phone Calls,Weighted vs Unweighted
+Sicilian Mafia: Weighted vs Unweighted,143,0.5757,Sicilian Mafia,Weighted vs Unweighted
+Phone Calls: With vs Without Duplicates,94,0.9612,Phone Calls,Duplicate Stability

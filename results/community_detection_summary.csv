@@ -1,0 +1,4 @@
+Dataset,Nodes,Edges,Connected_Components,Largest_Component_Size,Number_of_Communities,Modularity,Community_Sizes
+Meetings,95,248,5,86,12,0.5448569013404178,"22, 20, 19, 10, 5, 4, 4, 3, 2, 2, 2, 2"
+Phone Calls,94,120,4,85,9,0.6203856857802983,"29, 25, 13, 8, 7, 5, 3, 2, 2"
+Sicilian Mafia,143,326,5,134,10,0.5750113378684807,"37, 28, 25, 23, 17, 4, 3, 2, 2, 2"
